@@ -1,0 +1,2 @@
+![Status bar notification](http://s29.postimg.org/7dmecgr37/i_OS_Simulator_Screen_Shot_Mar_26_2015_10_48_42.png)Welcome to the iStatusNotifier wiki!
+![Status bar notification in different color](http://s29.postimg.org/945fdy8mb/i_OS_Simulator_Screen_Shot_Mar_26_2015_10_49_00.png)
